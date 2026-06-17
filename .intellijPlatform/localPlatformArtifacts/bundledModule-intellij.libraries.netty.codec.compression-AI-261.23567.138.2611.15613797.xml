@@ -1,0 +1,12 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.netty.codec.compression" revision="AI-261.23567.138.2611.15613797"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.netty.codec.compression" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.libraries.netty.buffer" rev="AI-261.23567.138.2611.15613797"/>
+  </dependencies>
+</ivy-module>

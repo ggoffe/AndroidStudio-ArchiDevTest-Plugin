@@ -1,0 +1,14 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.collaborationTools" revision="AI-261.23567.138.2611.15613797"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.collaborationTools" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.platform.vcs.dvcs.impl" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.platform.vcs.log.impl" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.platform.vcs.dvcs.impl.shared" rev="AI-261.23567.138.2611.15613797"/>
+  </dependencies>
+</ivy-module>

@@ -1,0 +1,33 @@
+<idea-plugin>
+    <supportsKotlinPluginMode supportsK2="true"/>
+
+    <id>com.example.icelandictutor.plugin</id>
+    <name>Icelandic Tutor Generator</name>
+    <vendor>Example</vendor>
+    <description>Pipeline multi-agents pour générer l'app Icelandic Tutor directement dans Android Studio.</description>
+
+    <depends>com.intellij.modules.platform</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <toolWindow
+            id="IcelandicTutor"
+            anchor="right"
+            factoryClass="com.example.icelanticplugin.IcelandicTutorToolWindowFactory"
+        />
+        <notificationGroup
+            id="IcelandicTutor.Notifications"
+            displayType="BALLOON"
+        />
+    </extensions>
+
+    <actions>
+        <action
+            id="IcelandicTutor.Generate"
+            class="com.example.icelanticplugin.GenerateAction"
+            text="Generate Icelandic Tutor App"
+            description="Lance le pipeline multi-agents"
+            icon="AllIcons.Actions.Execute">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

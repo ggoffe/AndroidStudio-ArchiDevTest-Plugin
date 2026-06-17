@@ -1,0 +1,12 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.platform.scriptDebugger.protocolReaderRuntime" revision="AI-261.23567.138.2611.15613797"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.platform.scriptDebugger.protocolReaderRuntime" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.platform.backend" rev="AI-261.23567.138.2611.15613797"/>
+  </dependencies>
+</ivy-module>

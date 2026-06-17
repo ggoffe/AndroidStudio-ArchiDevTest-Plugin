@@ -1,0 +1,18 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.xml.dom.impl" revision="AI-261.23567.138.2611.15613797"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.xml.dom.impl" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledModule" name="intellij.xml.dom" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.xml.impl" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.xml.psi" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.xml.structureView" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.xml.parser" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.libraries.cglib" rev="AI-261.23567.138.2611.15613797"/>
+    <dependency org="bundledModule" name="intellij.platform.backend" rev="AI-261.23567.138.2611.15613797"/>
+  </dependencies>
+</ivy-module>

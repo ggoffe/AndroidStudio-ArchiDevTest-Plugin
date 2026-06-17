@@ -1,0 +1,10 @@
+<ivy-module version="2.0">
+  <info organisation="bundledModule" module="intellij.libraries.jgoodies.common" revision="AI-261.23567.138.2611.15613797"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="intellij.libraries.jgoodies.common" ext="jar" conf="default" url="lib"/>
+  </publications>
+  <dependencies/>
+</ivy-module>
